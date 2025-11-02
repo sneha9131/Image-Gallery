@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image Gallery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="heading">
+        <h1>Explore Nature</h1>
+        <p>Discover the beauty that lies beyond the horizon&#127807;</p>
+        <button class="explore-btn">Start Your Adventure</button>
+    </header>
+    <div class="full-img" id="fullImgBox">
+        <img src="car.jpg" id="fullImg">
+        <span onclick="closeFullImg()">x</span>
+    </div>
+    <div class="img-gallery">
+        <img src="car.jpg"onclick="openFullImg()">
+        <img src="IMG-20251028-WA0014.jpg"onclick="openFullImg(this.src)">
+        <img src="IMG-20251028-WA0011.jpg"onclick="openFullImg(this.src)">
+        <img src="IMG-20251028-WA0009.jpg"onclick="openFullImg(this.src)">
+        <img src="IMG-20251028-WA0008.jpg"onclick="openFullImg(this.src)">
+        <img src="IMG-20251028-WA0007.jpg"onclick="openFullImg(this.src)">
+        <img src="IMG-20251028-WA0006.jpg"onclick="openFullImg(this.src)">
+        <img src="IMG-20251020-WA0029.jpg"onclick="openFullImg(this.src)">
+   
+    </div>
+
+
+    <script>
+        var fullImgBox = document.getElementById("fullImgBox");
+        var fullImg = document.getElementById("fullImg");
+
+        function openFullImg(pic){
+           fullImgBox.style.display ="flex";
+           fullImg.src = pic; 
+
+        }
+        function closeFullImg(){
+             fullImgBox.style.display ="none";
+
+        }
+    </script>
+    <footer>
+        <p>© 2025 Explore Nature &#127807;| Designed by Sneha Patidar&#128154;
+            Follow us: &#127758;Instagram | &#128038;Twitter | &#128248;Pinterest
+        </p>
+    </footer>
+</body>
+</html>
